@@ -1,0 +1,5 @@
+{
+  "name": "gh-pr-create",
+  "description": "Creates a GitHub PR with generated title and body from the diff against main",
+  "version": "1.0.0"
+}

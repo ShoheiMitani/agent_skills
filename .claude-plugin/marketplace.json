@@ -1,0 +1,21 @@
+{
+
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "shohei-marketplace",
+  "version": "0.0.1",
+  "description": "Shohei's personal Claude Code plugin marketplace",
+  "owner": {
+    "name": "ShoheiMitani"
+  },
+  "plugins": [
+    {
+      "name": "gh-pr-create",
+      "source": "./gh-pr-create",
+      "description": "Creates a GitHub PR with generated title and body from the diff against main",
+      "version": "1.0.0",
+      "author": {
+        "name": "ShoheiMitani"
+      }
+    }
+  ]
+}
